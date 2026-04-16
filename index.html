@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENDOR Xchange | Secure P2P Crypto Trading Platform</title>
+
+    <!-- Link to External CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="/" class="logo">VENDOR Xchange<span class="logo-suffix">.P2P</span></a>
+        <ul class="nav-links">
+            <li><a href="#marketplace">Marketplace</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">Trust Center</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-auth">
+            <button onclick="toggleTheme()" class="theme-toggle" aria-label="Toggle Theme">
+                <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+            <a href="frontend/index.html" class="btn-login">Log In</a>
+            <a href="frontend/index.html" class="btn-signup">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Buy & Sell Crypto <br><span style="color: var(--primary)">Peer-to-Peer</span></h1>
+            <p>Trade USDT, BTC, and more directly with local users. Secure escrow protection, zero fees, and 100+
+                payment methods.</p>
+            <div class="btn-group">
+                <a href="#marketplace" class="btn-signup" style="padding: 1.2rem 2.5rem; font-size: 1.1rem;">Start
+                    Trading Now</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="hero.png" alt="P2P Trading" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </section>
+
+    <!-- Marketplace Preview -->
+    <section class="market-preview" id="marketplace">
+        <div class="section-header">
+            <h2>Live Marketplace</h2>
+            <p>Choose from our top-rated advertisers today</p>
+        </div>
+
+        <table class="market-table">
+            <thead>
+                <tr>
+                    <th>Advertiser</th>
+                    <th>Price</th>
+                    <th>Limit / Available</th>
+                    <th>Payment Method</th>
+                    <th style="text-align: right">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="ad-user">
+                            <div class="user-avatar">KC</div>
+                            <div>
+                                <p style="font-weight: 700">KingCrypto_NG</p>
+                                <p style="font-size: 0.75rem; color: var(--text-muted)">1,204 orders | 99.8% completion
+                                </p>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="price-box">1,504.20 <span
+                                style="font-size: 0.8rem; color: var(--text-muted)">NGN</span></span></td>
+                    <td>
+                        <p style="font-size: 0.9rem">Limit: 200,000 - 1,500,000 NGN</p>
+                    </td>
+                    <td><span
+                            style="background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 4px; font-size: 0.85rem">Bank
+                            Transfer</span></td>
+                    <td style="text-align: right"><a href="#" class="btn-trade">Buy USDT</a></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ad-user">
+                            <div class="user-avatar" style="background: #0ecb81">ST</div>
+                            <div>
+                                <p style="font-weight: 700">SwiftTraders</p>
+                                <p style="font-size: 0.75rem; color: var(--text-muted)">856 orders | 100% completion</p>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="price-box">1,505.00 <span
+                                style="font-size: 0.8rem; color: var(--text-muted)">NGN</span></span></td>
+                    <td>
+                        <p style="font-size: 0.9rem">Limit: 50,000 - 500,000 NGN</p>
+                    </td>
+                    <td><span
+                            style="background: rgba(255,255,255,0.05); padding: 4px 12px; border-radius: 4px; font-size: 0.85rem">Kuda
+                            Bank</span></td>
+                    <td style="text-align: right"><a href="#" class="btn-trade">Buy USDT</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Trust Center Section -->
+    <section class="trust-center" id="about">
+        <div class="section-header">
+            <h2>Trust Center</h2>
+            <p>Our commitment to security and transparency</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Escrow Protection</h3>
+                <p>Funds are held in a secure vault until both parties fulfill their obligations. 100% protection for buyers and sellers.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Verified Merchants</h3>
+                <p>Every merchant undergoes a rigorous KYC verification process and must maintain a high completion rate.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Dispute Resolution</h3>
+                <p>Highly trained moderators available 24/7 to resolve any issues with fairness and speed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2>Why Trade on VENDOR Xchange?</h2>
+            <p>The safest way to exchange digital assets locally.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i style="font-style: normal; font-size: 3rem; display: block; margin-bottom: 1rem;">🛡️</i>
+                <h3>Secure Escrow</h3>
+                <p style="color: var(--text-muted)">Your crypto is held in a secure vault until the seller confirms
+                    receipt of payment.</p>
+            </div>
+            <div class="feature-card">
+                <i style="font-style: normal; font-size: 3rem; display: block; margin-bottom: 1rem;">⚡</i>
+                <h3>Instant Payouts</h3>
+                <p style="color: var(--text-muted)">Most trades are completed within 15 minutes or less with our
+                    verified merchants.</p>
+            </div>
+            <div class="feature-card">
+                <i style="font-style: normal; font-size: 3rem; display: block; margin-bottom: 1rem;">💬</i>
+                <h3>24/7 Live Support</h3>
+                <p style="color: var(--text-muted)">Our dedicated dispute resolution team is always available to handle
+                    any issues.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-header">
+            <h2>Get in Touch</h2>
+            <p>Need help? Our team is available 24/7</p>
+        </div>
+        <div class="card max-w-2xl mx-auto">
+            <div class="flex flex-col gap-4 text-center">
+                <p>Email: support@vendor-xchange.com</p>
+                <p>Telegram: @VendorX_Support</p>
+                <div class="btn-group justify-center">
+                    <button onclick="toggleSupportChat()" class="btn-signup">Open Live Chat</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Support Button -->
+    <button onclick="toggleSupportChat()" class="support-fab" aria-label="Open Support Chat">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span class="support-fab-text">Live Support</span>
+    </button>
+
+    <!-- Support Chat Window -->
+    <div id="supportChat" class="support-chat">
+        <div class="chat-header">
+            <h4>Live Support</h4>
+            <button onclick="toggleSupportChat()">&times;</button>
+        </div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="message bot-message">Hello! How can we help you today?</div>
+        </div>
+        <form onsubmit="handleSupportMessage(event)" class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="footer-main">
+            <div>
+                <a href="#" class="logo">VENDOR Xchange</a>
+                <p style="margin-top: 1.5rem; color: var(--text-muted)">Redefining local crypto trading with the most
+                    secure peer-to-peer ecosystem in the market.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem">Services</h4>
+                <ul style="list-style: none; line-height: 2">
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">P2P Trading</a></li>
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">Wallet Services</a></li>
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">Asset Security</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem">Resources</h4>
+                <ul style="list-style: none; line-height: 2">
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">Trading Guide</a></li>
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">FAQ</a></li>
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">Dispute Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem">Company</h4>
+                <ul style="list-style: none; line-height: 2">
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">About Us</a></li>
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">Careers</a></li>
+                    <li><a href="#" style="color: var(--text-muted); text-decoration: none">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VENDOR Xchange P2P. All rights reserved.</p>
+            <p>Built for the future of finance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
